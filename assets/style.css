@@ -107,3 +107,17 @@ footer.site { border-top: 1px solid var(--line); margin-top: 60px; padding: 26px
 footer.site .wrap { display: flex; flex-wrap: wrap; gap: 10px 22px; justify-content: space-between; }
 
 .note { background: var(--accent-soft); border-radius: var(--radius); padding: 16px 20px; font-size: 15px; }
+
+.social { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 6px; }
+.social a {
+  text-decoration: none; color: var(--ink); font-weight: 600; font-size: 15px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+  padding: 10px 16px; display: inline-flex; align-items: center; gap: 8px;
+}
+.social a:hover { border-color: var(--ink); }
+.social a .u { color: var(--muted); font-weight: 400; }
+.social a.tiktok::before { content: "\266A"; color: #2b2b2b; }
+.social a.instagram::before { content: "\25CF"; color: #9c4a63; }
+.social a.threads::before { content: "\0040"; color: #333; }
+footer.site .social { margin: 0; }
+footer.site .social a { padding: 6px 12px; font-size: 14px; }
